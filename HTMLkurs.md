@@ -10,7 +10,8 @@
 1. [HyperLink](https://www.tutorialspoint.com/html_online_training/html_hyperlink.asp)
 1. [Frames](https://www.tutorialspoint.com/html_online_training/html_frames.asp)
 1. [IFrames](https://www.tutorialspoint.com/html_online_training/html_iframes.asp)
-1. Blocks
-1. Fonts
-1. Form Tag
-1. Marquee
+1. [Blocks](https://www.tutorialspoint.com/html_online_training/html_blocks.asp)
+1. [Fonts](https://www.tutorialspoint.com/html_online_training/html_fonts.asp)
+1. [Form Tag](https://www.tutorialspoint.com/html_online_training/html_form_tag.asp)
+1. [Marquee](https://www.tutorialspoint.com/html_online_training/html_marquee.asp)
+1. [Embedding Media](https://www.tutorialspoint.com/html_online_training/html_embedding_media.asp)
